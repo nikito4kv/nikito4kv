@@ -52,8 +52,11 @@ written decisions.
 
 ## More work
 
+- **[AgentBrowser](https://github.com/nikito4kv/AgentBrowser)**: an autonomous agent that drives a real browser through vision (Gemini + Playwright); occlusion-aware clicks, a guard for risky buttons, 30 tests and CI.
+- **[Stock Importer](https://github.com/nikito4kv/stock-importer)**: a desktop app (PySide6) that turns a script into search intents with Gemini and fetches matching stock video and images; layered architecture, 162 tests, CI.
 - **[Telegram funnel with a Mini App](https://github.com/nikito4kv/telegram-funnel-miniapp)**: an aiogram bot that collects registrations and sends scheduled messages, with an analytics dashboard that opens inside Telegram (FastAPI, APScheduler, SQLAlchemy 2).
 - **[Game Aggregator](https://github.com/nikito4kv/game-aggregator)**: a TypeScript monorepo where the backend collects games from several external APIs, maps them to one model and serves a frontend; CI and Playwright e2e.
+- **[Subscription bot](https://github.com/nikito4kv/yokassa_bot)**: paid access to private Telegram channels through YooKassa (aiogram, PostgreSQL, Alembic), 52 tests.
 - **Recruiting bots** *(private)*: two Telegram bots, one for candidates and one for HR, with reminders and Google Calendar sync; a modular monolith with Docker and a web admin.
 - **Save Ur Money** *(private)*: an offline-first expense tracker in Flutter; all data lives in SQLite on the phone.
 
