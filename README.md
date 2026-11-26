@@ -22,7 +22,7 @@ written decisions.
       <h3><a href="https://github.com/nikito4kv/game-room-app">Game Room</a></h3>
       Voice rooms for friends: one link, no sign-up. Own noise suppression with threshold calibration, push-to-talk,
       screen sharing, a recap card after the evening. Live at <a href="https://game-room.space">game-room.space</a>.<br>
-      <sub>Next.js · TypeScript · LiveKit · 1,275 unit tests + 16 e2e scenarios</sub>
+      <sub>Next.js · TypeScript · LiveKit · 1,275 unit tests + 17 e2e scenarios</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/nikito4kv/tutor-os-app"><img src="https://raw.githubusercontent.com/nikito4kv/tutor-os-app/main/docs/screenshots/01-dashboard.png" alt="tutorOS"></a>
